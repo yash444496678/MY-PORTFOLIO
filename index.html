@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Yash Kumawat — Backend Developer</title>
+<meta name="description" content="Yash Kumawat — Backend Developer, Python &amp; AI enthusiast. Portfolio, projects and contact details." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Mobile top bar -->
+  <header class="topbar">
+    <span class="topbar-mark">YK<span class="dot">.</span></span>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <div class="backdrop" id="backdrop"></div>
+
+  <div class="shell">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top">
+        <span class="mark">YK<span class="dot">.</span></span>
+        <p class="mark-sub">Yash Kumawat</p>
+      </div>
+
+      <nav class="side-nav" aria-label="Primary">
+        <a href="#home" class="nav-link" data-nav>home</a>
+        <a href="#skills" class="nav-link" data-nav>skills</a>
+        <a href="#projects" class="nav-link" data-nav>projects</a>
+        <a href="#education" class="nav-link" data-nav>education</a>
+        <a href="#contact" class="nav-link" data-nav>contact</a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <p class="status-line"><span class="status-dot" aria-hidden="true"></span>open to backend roles</p>
+        <ul class="social-row">
+          <li>
+            <a href="mailto:tuneyash987@gmail.com" aria-label="Email Yash">
+              <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M3 5.5A1.5 1.5 0 0 1 4.5 4h15A1.5 1.5 0 0 1 21 5.5v13a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18.5v-13Zm2.1.6 6.6 5.15a1.5 1.5 0 0 0 1.86 0l6.6-5.15H5.1ZM19.5 7.9l-6.03 4.7a3 3 0 0 1-3.7 0L3.5 7.9v10.6h16V7.9Z"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="tel:+918209864868" aria-label="Call Yash">
+              <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.3 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.3 1.1L6.6 10.8Z"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/yash-kumawat-306b0a379/" target="_blank" rel="noopener" aria-label="Yash on LinkedIn">
+              <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M6.9 8.6H3.7V20h3.2V8.6ZM5.3 3.4a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8ZM20.3 20h-3.2v-5.9c0-1.4 0-3.2-2-3.2s-2.3 1.5-2.3 3.1V20H9.6V8.6h3.1v1.6h.1c.4-.8 1.5-1.7 3.1-1.7 3.3 0 3.9 2.2 3.9 5V20Z"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/yash444496678" target="_blank" rel="noopener" aria-label="Yash on GitHub">
+              <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.5c.5.1.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.15-1.11-1.46-1.11-1.46-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.95 0-1.1.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.4 9.4 0 0 1 5 0c1.9-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.69 0 3.85-2.35 4.7-4.58 4.94.36.32.68.94.68 1.9v2.82c0 .27.18.59.69.48A10 10 0 0 0 12 2Z"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Main content -->
+    <main>
+
+      <!-- HOME / HERO -->
+      <section id="home" class="section hero">
+        <div class="console" role="group" aria-label="Introduction">
+          <div class="console-bar">
+            <span class="console-dot"></span><span class="console-dot"></span><span class="console-dot"></span>
+            <span class="console-title">yash@portfolio: ~</span>
+          </div>
+          <div class="console-body" id="consoleBody">
+            <!-- filled by script.js -->
+          </div>
+        </div>
+
+        <p class="hero-summary">
+          Computer Science student building backend systems in Python — REST
+          APIs, data pipelines and small AI-driven tools. Comfortable working
+          close to the data layer, and currently deepening my hands-on
+          experience with FastAPI and applied machine learning.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary" data-scroll>See current projects</a>
+          <a href="#contact" class="btn btn-ghost" data-scroll>Get in touch</a>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills" class="section">
+        <h2 class="section-heading"><span class="heading-index">01</span>Skills</h2>
+
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>Languages</h3>
+            <ul class="tag-list">
+              <li>Python <span class="tag-note">advanced</span></li>
+              <li>C</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Backend &amp; tools</h3>
+            <ul class="tag-list">
+              <li>Backend development</li>
+              <li>REST APIs</li>
+              <li>Git</li>
+              <li>GitHub</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>AI &amp; other</h3>
+            <ul class="tag-list">
+              <li>Artificial intelligence</li>
+              <li>Machine learning basics</li>
+              <li>Problem solving</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects" class="section">
+        <h2 class="section-heading"><span class="heading-index">02</span>Projects</h2>
+        <p class="section-lede">Both projects below are actively being built — click one to expand what's done and what's next.</p>
+
+        <div class="project-list" id="projectList">
+
+          <article class="project-card" data-project>
+            <button class="project-head" data-project-toggle aria-expanded="false">
+              <div class="project-head-text">
+                <h3>AI-Powered Resume Screening API</h3>
+                <p class="project-blurb">A backend REST API that parses uploaded resumes and scores them against a job description.</p>
+              </div>
+              <div class="project-head-meta">
+                <span class="status-chip"><span class="status-dot" aria-hidden="true"></span>in progress</span>
+                <svg class="chev" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M7 10l5 5 5-5H7Z"/></svg>
+              </div>
+            </button>
+            <div class="project-body">
+              <ul>
+                <li>Building the core REST API in Python with FastAPI to accept resume uploads and return a match score against a job description.</li>
+                <li>Designing the NLP pipeline that extracts skills, experience, and education fields from unstructured resume text for automated ranking.</li>
+                <li>Setting up SQLite-based storage for parsed candidate data and a basic authentication layer for recruiter access.</li>
+              </ul>
+              <p class="tech-line"><span>Tech:</span> Python, FastAPI, REST APIs, SQLite, basic NLP</p>
+            </div>
+          </article>
+
+          <article class="project-card" data-project>
+            <button class="project-head" data-project-toggle aria-expanded="false">
+              <div class="project-head-text">
+                <h3>Expense Tracker with ML-Based Category Prediction</h3>
+                <p class="project-blurb">A Python backend that logs expenses and predicts spending categories with a trained classifier.</p>
+              </div>
+              <div class="project-head-meta">
+                <span class="status-chip"><span class="status-dot" aria-hidden="true"></span>in progress</span>
+                <svg class="chev" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M7 10l5 5 5-5H7Z"/></svg>
+              </div>
+            </button>
+            <div class="project-body">
+              <ul>
+                <li>Developing a Python backend application that logs personal expenses and uses a machine learning classifier to auto-predict spending categories.</li>
+                <li>Working on feature extraction from transaction descriptions and training a baseline Scikit-learn classification model.</li>
+                <li>Planning a REST API layer so the tracker can be accessed from a simple frontend once the core logic is complete.</li>
+              </ul>
+              <p class="tech-line"><span>Tech:</span> Python, Pandas, Scikit-learn, REST APIs</p>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- EDUCATION -->
+      <section id="education" class="section">
+        <h2 class="section-heading"><span class="heading-index">03</span>Education</h2>
+
+        <ol class="timeline">
+          <li class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <p class="timeline-date">Jul '25 — Present</p>
+              <h3>Lovely Professional University</h3>
+              <p class="timeline-sub">Bachelor of Technology, Computer Science · CGPA 7.60</p>
+              <p class="timeline-loc">Phagwara, Punjab</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <p class="timeline-date">Apr '24 — May '25</p>
+              <h3>Sem School</h3>
+              <p class="timeline-sub">Intermediate (12th), PCM/Science · 89%</p>
+              <p class="timeline-loc">Sikar, Rajasthan</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <p class="timeline-date">Apr '22 — May '23</p>
+              <h3>Sem School</h3>
+              <p class="timeline-sub">Matriculation (10th) · 75%</p>
+              <p class="timeline-loc">Sikar, Rajasthan</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="extra-columns">
+          <div class="extra-col">
+            <h3>Certifications</h3>
+            <ul class="plain-list">
+              <li>Python Programming — full course certification</li>
+              <li>Artificial Intelligence — course certification</li>
+            </ul>
+          </div>
+          <div class="extra-col">
+            <h3>Interests</h3>
+            <ul class="plain-list">
+              <li>Backend development &amp; API design</li>
+              <li>Artificial intelligence &amp; machine learning</li>
+              <li>Open source contribution</li>
+              <li>Competitive programming</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="section contact-section">
+        <h2 class="section-heading"><span class="heading-index">04</span>Contact</h2>
+        <p class="section-lede">Open to backend / Python internship and junior-developer opportunities — feel free to reach out.</p>
+
+        <div class="contact-grid">
+          <button class="contact-card" id="copyEmailBtn" data-copy="tuneyash987@gmail.com">
+            <span class="contact-label">Email</span>
+            <span class="contact-value">tuneyash987@gmail.com</span>
+            <span class="contact-hint" id="copyHint">click to copy</span>
+          </button>
+
+          <a class="contact-card" href="tel:+918209864868">
+            <span class="contact-label">Phone</span>
+            <span class="contact-value">+91 82098 64868</span>
+            <span class="contact-hint">tap to call</span>
+          </a>
+
+          <a class="contact-card" href="https://www.linkedin.com/in/yash-kumawat-306b0a379/" target="_blank" rel="noopener">
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-value">/in/yash-kumawat</span>
+            <span class="contact-hint">view profile</span>
+          </a>
+
+          <a class="contact-card" href="https://github.com/yash444496678" target="_blank" rel="noopener">
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">/yash444496678</span>
+            <span class="contact-hint">view code</span>
+          </a>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <p>Built &amp; maintained by Yash Kumawat.</p>
+      </footer>
+
+    </main>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
